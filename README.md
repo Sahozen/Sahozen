@@ -1,45 +1,27 @@
+![Bannière](banner.webp)
+
 # Saho
 
-## Français
+Infrastructure, auto-hébergement et petits jeux web à jouer à plusieurs, pensés pour tourner chez soi, simplement.
 
-Administrateur systèmes, virtualisation et réseaux, en reconversion de la comptabilité vers l'infrastructure informatique. Je prépare actuellement un master en systèmes, réseaux et cloud, en alternance en administration systèmes et réseaux.
+## Projets
 
-### Compétences
+Tous en préparation pour le moment, rien n'est encore publié ici.
 
-- **Virtualisation :** Proxmox, Nutanix
-- **Systèmes :** Linux, Windows Server / Active Directory
-- **Gestion des identités et des postes :** Microsoft Intune, Microsoft Entra ID
-- **Réseaux et sécurité :** FortiGate, Wazuh
-- **Supervision :** Zabbix
-- **Automatisation et conteneurs :** Ansible, Docker, Terraform
+- **Loup-garou companion** (nom de travail) — compagnon de partie pour un jeu de loup-garou entre amis. En préparation.
+- **Jeu de l'imposteur** (nom à venir) — jeu de déduction multijoueur. En préparation.
+- **Quiz multijoueur** (nom à venir) — quiz à plusieurs, en local ou à distance. En préparation.
 
-### Certifications et formations
+## Ce que j'utilise
 
-- Parallels RAS Technical Professional
-- Cursus CCNA 1 à 3 (Cisco Networking Academy) — formation suivie, sans certification officielle CCNA
-- Badges Cisco
-- ANSSI SecNumacadémie
-- Anglais technique
+- Linux, virtualisation et conteneurs au quotidien
+- Docker pour empaqueter et auto-héberger les applications
+- Automatisation et supervision pour garder les services en vie
+
+## Signaler un problème
+
+Pas d'adresse e-mail publique : ouvre un ticket (issue) sur le dépôt concerné, ou utilise le signalement privé de GitHub pour tout sujet sensible.
 
 ---
 
-## English
-
-Systems, virtualization and network administrator, having moved from accounting into IT infrastructure. I am currently studying for a master's degree in systems, networks and cloud, while working in a work-study role in systems and network administration.
-
-### Skills
-
-- **Virtualization:** Proxmox, Nutanix
-- **Systems:** Linux, Windows Server / Active Directory
-- **Identity and endpoint management:** Microsoft Intune, Microsoft Entra ID
-- **Networks and security:** FortiGate, Wazuh
-- **Monitoring:** Zabbix
-- **Automation and containers:** Ansible, Docker, Terraform
-
-### Certifications and training
-
-- Parallels RAS Technical Professional
-- CCNA 1–3 curriculum (Cisco Networking Academy) — coursework completed, without official CCNA certification
-- Cisco badges
-- ANSSI SecNumacadémie
-- Technical English
+*EN — Self-hosted infrastructure and small multiplayer web games, built to run at home. Projects above are in preparation, nothing published yet. Issues welcome on each repository; no public email.*
