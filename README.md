@@ -24,7 +24,7 @@ Tous en préparation pour le moment, rien n'est encore publié ici.
 ## Certifications et cours suivis
 
 - Parallels RAS Technical Professional
-- Cursus CCNA 1, 2 et 3 (Networking Academy) — cours suivis, sans certification officielle
+- Certifications CCNA 1, 2 et 3 (Cisco Networking Academy)
 - Badges Cisco
 - ANSSI SecNumacadémie
 - Anglais technique (lecture de documentation)
@@ -35,4 +35,4 @@ Pas d'adresse e-mail publique : ouvre un ticket (issue) sur le dépôt concerné
 
 ---
 
-*EN — Systems, virtualization and network administrator, retrained from accounting into infrastructure. Master's degree in systems, networks and cloud in progress, on a work-study placement in systems and network administration. Self-hosted infrastructure and small multiplayer web games, built to run at home. Projects above are in preparation, nothing published yet. Skills: Proxmox, Nutanix, Linux, Windows Server/AD, Intune/Entra ID, FortiGate, Wazuh, Zabbix, Ansible, Docker, Terraform. Certifications and courses: Parallels RAS Technical Professional, CCNA 1–3 Networking Academy coursework (no official certification), Cisco badges, ANSSI SecNumacadémie, technical English. Issues welcome on each repository; no public email.*
+*EN — Systems, virtualization and network administrator, retrained from accounting into infrastructure. Master's degree in systems, networks and cloud in progress, on a work-study placement in systems and network administration. Self-hosted infrastructure and small multiplayer web games, built to run at home. Projects above are in preparation, nothing published yet. Skills: Proxmox, Nutanix, Linux, Windows Server/AD, Intune/Entra ID, FortiGate, Wazuh, Zabbix, Ansible, Docker, Terraform. Certifications and courses: Parallels RAS Technical Professional, CCNA 1–3 certifications (Cisco Networking Academy), Cisco badges, ANSSI SecNumacadémie, technical English. Issues welcome on each repository; no public email.*
